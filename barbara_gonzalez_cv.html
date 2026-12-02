@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bárbara González — Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --black: #0a0a0a;
+      --gray-900: #171717;
+      --gray-800: #262626;
+      --gray-700: #404040;
+      --gray-600: #525252;
+      --gray-500: #737373;
+      --gray-400: #a3a3a3;
+      --gray-300: #d4d4d4;
+      --gray-200: #e5e5e5;
+      --gray-100: #f5f5f5;
+      --gray-50: #fafafa;
+      --white: #ffffff;
+
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-display: 'Space Grotesk', 'Inter', sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    ::selection {
+      background: var(--black);
+      color: var(--white);
+    }
+
+    a {
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--black);
+      outline-offset: 2px;
+    }
+
+    html {
+      font-size: 15px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      background-color: var(--gray-200);
+      color: var(--gray-900);
+      font-family: var(--font-sans);
+      line-height: 1.55;
+      padding: 2.5rem 1.25rem;
+    }
+
+    /* Top utility bar (screen only) */
+    .toolbar {
+      max-width: 900px;
+      margin: 0 auto 1rem;
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .print-btn {
+      appearance: none;
+      background: var(--black);
+      color: var(--white);
+      border: 1px solid var(--black);
+      padding: 0.5rem 0.95rem;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .print-btn:hover {
+      background: var(--white);
+      color: var(--black);
+    }
+
+    .print-btn svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    /* Resume Sheet */
+    .sheet {
+      max-width: 900px;
+      margin: 0 auto;
+      background: var(--white);
+      border: 1px solid var(--gray-300);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+      padding: 3rem 3.25rem;
+    }
+
+    /* Header / Masthead */
+    .masthead {
+      text-align: center;
+      padding-bottom: 1.85rem;
+      border-bottom: 2px solid var(--black);
+      position: relative;
+    }
+
+    .masthead::after {
+      content: "";
+      display: block;
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -5px;
+      height: 1px;
+      background: var(--gray-300);
+    }
+
+    .name {
+      font-family: var(--font-display);
+      font-size: clamp(1.9rem, 4vw, 2.75rem);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--black);
+      line-height: 1.1;
+      text-transform: uppercase;
+    }
+
+    .name .underscore {
+      color: var(--gray-500);
+      font-weight: 600;
+    }
+
+    .role-badge {
+      display: inline-block;
+      margin-top: 0.75rem;
+      padding: 0.28rem 0.85rem;
+      border: 1px solid var(--black);
+      background: var(--gray-50);
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: var(--black);
+      text-transform: uppercase;
+    }
+
+    /* Section Headings */
+    .section-title {
+      font-family: var(--font-mono);
+      font-size: 0.88rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--black);
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-bottom: 1.1rem;
+    }
+
+    .section-title::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--gray-300);
+    }
+
+    /* Profile + Contact Band */
+    .intro-band {
+      display: grid;
+      grid-template-columns: 1.55fr 1fr;
+      gap: 2.25rem;
+      padding: 1.85rem 0;
+      border-bottom: 2px solid var(--black);
+      align-items: start;
+    }
+
+    .about-text {
+      font-size: 0.92rem;
+      color: var(--gray-800);
+      line-height: 1.65;
+      text-align: left;
+    }
+
+    .contact-card {
+      background: var(--gray-50);
+      border: 1px solid var(--gray-200);
+      padding: 1.1rem 1.2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+      margin-top: 0.15rem;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      font-size: 0.84rem;
+      color: var(--gray-900);
+      text-decoration: none;
+      transition: opacity 0.15s ease;
+    }
+
+    a.contact-item:hover {
+      opacity: 0.65;
+    }
+
+    .contact-icon {
+      width: 28px;
+      height: 28px;
+      border: 1px solid var(--gray-300);
+      background: var(--white);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: var(--black);
+    }
+
+    .contact-icon svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    .contact-meta {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .contact-label {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gray-500);
+      line-height: 1.2;
+    }
+
+    .contact-value {
+      font-weight: 500;
+      color: var(--black);
+      word-break: break-word;
+      line-height: 1.35;
+    }
+
+    /* Main Two-Column Grid */
+    .main-grid {
+      display: grid;
+      grid-template-columns: 275px 1fr;
+      padding-top: 2rem;
+      gap: 2.5rem;
+    }
+
+    /* Left Sidebar */
+    .sidebar {
+      border-right: 1px solid var(--gray-300);
+      padding-right: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.75rem;
+    }
+
+    .sub-heading {
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--black);
+      margin-bottom: 0.75rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--gray-200);
+    }
+
+    .skill-category {
+      margin-bottom: 0.85rem;
+    }
+
+    .skill-category:last-child {
+      margin-bottom: 0;
+    }
+
+    .skill-cat-label {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: var(--gray-600);
+      display: block;
+      margin-bottom: 0.38rem;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.32rem;
+      list-style: none;
+    }
+
+    .tag {
+      font-size: 0.76rem;
+      font-weight: 500;
+      color: var(--gray-900);
+      background: var(--gray-50);
+      border: 1px solid var(--gray-300);
+      padding: 0.16rem 0.48rem;
+      line-height: 1.35;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .tag:hover {
+      background: var(--black);
+      color: var(--white);
+      border-color: var(--black);
+    }
+
+    /* Clean monochrome list for soft skills */
+    .clean-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.42rem;
+    }
+
+    .clean-list li {
+      font-size: 0.84rem;
+      color: var(--gray-800);
+      padding-left: 0.95rem;
+      position: relative;
+      line-height: 1.4;
+    }
+
+    .clean-list li::before {
+      content: "";
+      width: 4px;
+      height: 4px;
+      background: var(--black);
+      position: absolute;
+      left: 0;
+      top: 0.52rem;
+    }
+
+    /* Languages */
+    .lang-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+
+    .lang-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      font-size: 0.84rem;
+    }
+
+    .lang-name {
+      font-weight: 600;
+      color: var(--black);
+    }
+
+    .lang-level {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--gray-600);
+      background: var(--gray-100);
+      padding: 0.1rem 0.42rem;
+      border: 1px solid var(--gray-200);
+    }
+
+    /* Additional Info Box */
+    .info-note {
+      background: var(--gray-50);
+      border-left: 2px solid var(--black);
+      padding: 0.65rem 0.8rem;
+      font-size: 0.83rem;
+      color: var(--gray-800);
+    }
+
+    /* Right Content Area */
+    .content-col {
+      display: flex;
+      flex-direction: column;
+      gap: 2.15rem;
+    }
+
+    /* Timeline Experience */
+    .timeline {
+      position: relative;
+      padding-left: 1.35rem;
+      border-left: 1px solid var(--gray-300);
+      display: flex;
+      flex-direction: column;
+      gap: 1.65rem;
+    }
+
+    .job {
+      position: relative;
+    }
+
+    .job::before {
+      content: "";
+      position: absolute;
+      left: calc(-1.35rem - 4.5px);
+      top: 0.35rem;
+      width: 8px;
+      height: 8px;
+      background: var(--white);
+      border: 2px solid var(--black);
+    }
+
+    .job:first-child::before {
+      background: var(--black);
+    }
+
+    .job-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .job-company {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--black);
+      line-height: 1.3;
+    }
+
+    .job-meta-right {
+      text-align: right;
+      flex-shrink: 0;
+    }
+
+    .job-location {
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--gray-600);
+      display: block;
+      line-height: 1.25;
+    }
+
+    .job-dates {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--gray-700);
+      background: var(--gray-100);
+      border: 1px solid var(--gray-200);
+      padding: 0.1rem 0.45rem;
+      display: inline-block;
+      margin-top: 0.22rem;
+    }
+
+    .job-role {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--gray-700);
+      margin-bottom: 0.6rem;
+    }
+
+    .job-bullets {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.38rem;
+    }
+
+    .job-bullets li {
+      font-size: 0.87rem;
+      color: var(--gray-800);
+      padding-left: 1rem;
+      position: relative;
+      line-height: 1.5;
+    }
+
+    .job-bullets li::before {
+      content: "—";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--gray-500);
+      font-weight: 600;
+    }
+
+    /* Education */
+    .edu-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .edu-item {
+      padding: 0.85rem 1rem;
+      border: 1px solid var(--gray-200);
+      background: var(--gray-50);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+
+    .edu-degree {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--black);
+      line-height: 1.35;
+      margin-bottom: 0.22rem;
+    }
+
+    .edu-school {
+      font-size: 0.83rem;
+      color: var(--gray-700);
+    }
+
+    .edu-years {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--black);
+      background: var(--white);
+      border: 1px solid var(--gray-300);
+      padding: 0.16rem 0.5rem;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 760px) {
+      body {
+        padding: 1rem 0.5rem;
+      }
+
+      .sheet {
+        padding: 1.75rem 1.35rem;
+      }
+
+      .intro-band {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+      }
+
+      .main-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .sidebar {
+        border-right: none;
+        border-bottom: 2px solid var(--black);
+        padding-right: 0;
+        padding-bottom: 1.75rem;
+      }
+
+      .job-header {
+        flex-direction: column;
+        gap: 0.25rem;
+      }
+
+      .job-meta-right {
+        text-align: left;
+      }
+
+      .edu-item {
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+    }
+
+    /* Print optimization (fits cleanly onto A4 monochrome) */
+    @media print {
+      @page {
+        size: A4;
+        margin: 10mm 12mm;
+      }
+
+      html {
+        font-size: 12.2px;
+      }
+
+      body {
+        background: var(--white);
+        padding: 0;
+      }
+
+      .toolbar {
+        display: none !important;
+      }
+
+      .sheet {
+        max-width: 100%;
+        border: none;
+        box-shadow: none;
+        padding: 0;
+      }
+
+      .masthead {
+        padding-bottom: 1.1rem;
+      }
+
+      .intro-band {
+        padding: 1.15rem 0;
+        gap: 1.5rem;
+      }
+
+      .main-grid {
+        padding-top: 1.25rem;
+        grid-template-columns: 235px 1fr;
+        gap: 1.75rem;
+      }
+
+      .sidebar {
+        padding-right: 1.4rem;
+        gap: 1.15rem;
+      }
+
+      .content-col {
+        gap: 1.4rem;
+      }
+
+      .timeline {
+        gap: 1.1rem;
+      }
+
+      .edu-list {
+        gap: 0.65rem;
+      }
+
+      .edu-item {
+        padding: 0.55rem 0.75rem;
+      }
+
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="toolbar">
+    <button class="print-btn" type="button" onclick="window.print()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+        <path d="M6 9V2h12v7" />
+        <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+        <rect x="6" y="14" width="12" height="8" />
+      </svg>
+      PRINT / SAVE PDF
+    </button>
+  </div>
+
+  <main class="sheet">
+    <!-- Masthead -->
+    <header class="masthead">
+      <h1 class="name"><span class="underscore">_</span>BÁRBARA<span class="underscore">_</span>GONZÁLEZ</h1>
+      <div class="role-badge">_WEB_DEVELOPER</div>
+    </header>
+
+    <!-- About & Contact -->
+    <section class="intro-band" aria-labelledby="about-heading">
+      <div>
+        <h2 id="about-heading" class="section-title">_ABOUT_ME</h2>
+        <p class="about-text">
+          Photographer turned Web Developer, passionate about connecting the technical side of coding with visual storytelling and design. I come from dynamic, creative environments where I’ve handled digital workflows, project management, and client-facing roles. I thrive on finding practical solutions to complex problems and am looking for a team where I can contribute this unique mix of technical expertise and creative vision.
+        </p>
+      </div>
+
+      <aside class="contact-card" aria-label="Contact Information">
+        <a class="contact-item" href="tel:+34676338354">
+          <span class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="6" y="2" width="12" height="20" rx="1" />
+              <line x1="11" y1="18" x2="13" y2="18" />
+            </svg>
+          </span>
+          <span class="contact-meta">
+            <span class="contact-label">Phone</span>
+            <span class="contact-value">676 338 354</span>
+          </span>
+        </a>
+
+        <a class="contact-item" href="mailto:gonzalezperez.barbara@gmail.com">
+          <span class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="2" y="4" width="20" height="16" rx="1" />
+              <path d="M2 6l10 7 10-7" />
+            </svg>
+          </span>
+          <span class="contact-meta">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">gonzalezperez.barbara@gmail.com</span>
+          </span>
+        </a>
+
+        <a class="contact-item" href="https://www.linkedin.com/in/barbara-gonzalez-perez/" target="_blank" rel="noopener noreferrer">
+          <span class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="2" y1="12" x2="22" y2="12" />
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+            </svg>
+          </span>
+          <span class="contact-meta">
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">linkedin.com/in/barbara-gonzalez-perez</span>
+          </span>
+        </a>
+      </aside>
+    </section>
+
+    <!-- Two-Column Body -->
+    <div class="main-grid">
+      <!-- Left Column: Skills, Languages, Additional Info -->
+      <aside class="sidebar">
+        <section aria-labelledby="skills-heading">
+          <h2 id="skills-heading" class="section-title">_SKILLS</h2>
+
+          <h3 class="sub-heading">Technical skills</h3>
+
+          <div class="skill-category">
+            <span class="skill-cat-label">Languages &amp; technologies</span>
+            <ul class="tag-list">
+              <li class="tag">JavaScript</li>
+              <li class="tag">TypeScript</li>
+              <li class="tag">Node.js</li>
+              <li class="tag">PHP</li>
+              <li class="tag">AWS</li>
+              <li class="tag">HTML</li>
+              <li class="tag">CSS</li>
+            </ul>
+          </div>
+
+          <div class="skill-category">
+            <span class="skill-cat-label">Frameworks</span>
+            <ul class="tag-list">
+              <li class="tag">React</li>
+              <li class="tag">Redux</li>
+              <li class="tag">Angular</li>
+              <li class="tag">Laravel</li>
+            </ul>
+          </div>
+
+          <div class="skill-category">
+            <span class="skill-cat-label">Databases</span>
+            <ul class="tag-list">
+              <li class="tag">SQL</li>
+            </ul>
+          </div>
+
+          <div class="skill-category">
+            <span class="skill-cat-label">Version control</span>
+            <ul class="tag-list">
+              <li class="tag">GitHub</li>
+              <li class="tag">GitLab</li>
+            </ul>
+          </div>
+
+          <div class="skill-category">
+            <span class="skill-cat-label">Tools</span>
+            <ul class="tag-list">
+              <li class="tag">Trello</li>
+              <li class="tag">Notion</li>
+            </ul>
+          </div>
+
+          <div class="skill-category">
+            <span class="skill-cat-label">Methodologies</span>
+            <ul class="tag-list">
+              <li class="tag">TDD</li>
+              <li class="tag">Certified Scrum Developer (CSD)</li>
+              <li class="tag">Design thinking</li>
+            </ul>
+          </div>
+
+          <div class="skill-category">
+            <span class="skill-cat-label">Design &amp; digital content</span>
+            <ul class="tag-list">
+              <li class="tag">Adobe Creative Suite</li>
+            </ul>
+          </div>
+        </section>
+
+        <section aria-labelledby="soft-skills-heading">
+          <h3 id="soft-skills-heading" class="sub-heading">Soft skills</h3>
+          <ul class="clean-list">
+            <li>Communication and teamwork</li>
+            <li>Project management</li>
+            <li>Team coordination</li>
+            <li>Organization and planning</li>
+            <li>Attention to detail</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="languages-heading">
+          <h3 id="languages-heading" class="sub-heading">Languages</h3>
+          <ul class="lang-list">
+            <li class="lang-item">
+              <span class="lang-name">English</span>
+              <span class="lang-level">Upper-Intermediate</span>
+            </li>
+            <li class="lang-item">
+              <span class="lang-name">Spanish</span>
+              <span class="lang-level">Native</span>
+            </li>
+            <li class="lang-item">
+              <span class="lang-name">Valencian</span>
+              <span class="lang-level">B2</span>
+            </li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="additional-heading">
+          <h3 id="additional-heading" class="sub-heading">Additional information</h3>
+          <div class="info-note">
+            Full driving license and own vehicle
+          </div>
+        </section>
+      </aside>
+
+      <!-- Right Column: Work Experience & Education -->
+      <div class="content-col">
+        <section aria-labelledby="experience-heading">
+          <h2 id="experience-heading" class="section-title">_WORK_EXPERIENCE</h2>
+
+          <div class="timeline">
+            <article class="job">
+              <div class="job-header">
+                <h3 class="job-company">Sopra Steria</h3>
+                <div class="job-meta-right">
+                  <span class="job-location">Valencia</span>
+                  <span class="job-dates">March 2026 – May 2026</span>
+                </div>
+              </div>
+              <div class="job-role">Internship</div>
+              <ul class="job-bullets">
+                <li>Front-end web development with React, Angular, Tailwind and Bootstrap. API integration.</li>
+              </ul>
+            </article>
+
+            <article class="job">
+              <div class="job-header">
+                <h3 class="job-company">Saltarinas S.L.</h3>
+                <div class="job-meta-right">
+                  <span class="job-location">Valencia</span>
+                  <span class="job-dates">February 2022 – November 2024</span>
+                </div>
+              </div>
+              <div class="job-role">Project Manager</div>
+              <ul class="job-bullets">
+                <li>End-to-end project planning and tracking</li>
+                <li>Coordinated multidisciplinary teams using organizational methodologies</li>
+                <li>Administrative management, procurement and bidding processes, technical documentation, and project reporting</li>
+              </ul>
+            </article>
+
+            <article class="job">
+              <div class="job-header">
+                <h3 class="job-company">Estudio Fotográfico Carlos Gutiérrez, Attitude Fotografía, Arena Studio</h3>
+                <div class="job-meta-right">
+                  <span class="job-location">Valencia</span>
+                  <span class="job-dates">June 2008 – February 2022</span>
+                </div>
+              </div>
+              <div class="job-role">Photographer and digital post-producer</div>
+              <ul class="job-bullets">
+                <li>Delivered result-oriented digital production and post-production.</li>
+                <li>End-to-end management of digital workflows and coordination of the post-production team</li>
+                <li>Adapted content to meet technical and specific standards</li>
+                <li>Designed layouts and optimized digital assets</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section aria-labelledby="education-heading">
+          <h2 id="education-heading" class="section-title">_EDUCATION</h2>
+
+          <div class="edu-list">
+            <article class="edu-item">
+              <div>
+                <h3 class="edu-degree">Higher Technician in Web Application Development (CFGS Desarrollo de Aplicaciones Web)</h3>
+                <div class="edu-school">CEED-CV</div>
+              </div>
+              <span class="edu-years">2021 – 2026</span>
+            </article>
+
+            <article class="edu-item">
+              <div>
+                <h3 class="edu-degree">Bachelor’s Degree in Audiovisual Communication</h3>
+                <div class="edu-school">Universitat Politècnica de València</div>
+              </div>
+              <span class="edu-years">2001 – 2006</span>
+            </article>
+
+            <article class="edu-item">
+              <div>
+                <h3 class="edu-degree">HND in Photography and Audiovisual Imaging (CFGS Imagen)</h3>
+                <div class="edu-school">Colegio Juan Comenius</div>
+              </div>
+              <span class="edu-years">1999 – 2001</span>
+            </article>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>
