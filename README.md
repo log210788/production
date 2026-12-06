@@ -61,3 +61,8 @@ Interactive lesson companions, cleaned transcripts, and spatial vocabulary syste
 ### 9. **[Lesson 07: JS, Angular & Programming Best Practices Study Lab (`lesson-07-js-angular-prep.html`)](https://log210788.github.io/production/lesson-07-js-angular-prep.html)**
 - **Lesson Plan:** [Lesson_11-20-2026_Plan.md](./Lesson_11-20-2026_Plan.md)
 - **Features:** *8 Programming Best Practices* (with `❌ Before / ✅ After` code, spoken interview phrases, and a 30-second pitch timer), *JavaScript Technical Drills* (`var` vs `let` + `setTimeout`, `fetch` error handling, immutability), *Angular Basics & Code Review* (component communication, RxJS memory leak fix, `OnPush` change detection), and *4-Step Interview Technique Checklist*.
+
+### 10. **[Lesson 08: Panic-Proof Technical Interview & Angular/TS Lab (`lesson-08-technical-interview-sim.html`)](https://log210788.github.io/production/lesson-08-technical-interview-sim.html)**
+- **Date:** Tuesday, November 24, 2026 • 50 minutes.
+- **Lesson Plan & Canvas Kit:** [Lesson_11-24-2026_Plan.md](./Lesson_11-24-2026_Plan.md) • [Preply Canvas Kit](./Lesson_11-24-2026_Preply_Canvas.md)
+- **Features:** *4 Panic-Proof Speaking Phrases* (with audio + 3-Point Answer Rule), *Fresh JS & TypeScript Live Debugging Drills* (immutability, `?.` & `??` null safety, `try/catch/finally` loading state), *Angular & Architecture 3-Point Drills* (`@Input`/`@Output` vs. `Service`, `track`/`trackBy`, Smart vs. Presentational), and *Stage 1/3 60s Pitch + Live Scorecard*.

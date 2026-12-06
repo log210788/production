@@ -1,0 +1,1628 @@
+﻿# Krisp ID: 01a1f3e5c875702faf0aff10b4928893 | Started (BKK): 2026-11-20 16:00 | Duration: 116.1 min
+Lewis | 00:00
+ Hi, Barbara, how are you doing today?
+Barbara | 00:02
+ Hi. Good morning.
+Lewis | 00:04
+ I'm just going to change my audio.
+Can you hear me?
+Barbara | 00:25
+ Yeah.
+Lewis | 00:25
+ Me? Well...
+Barbara | 00:26
+ I can hear you.
+Lewis | 00:28
+ Good, very good. So today, if it's okay, we're going to do a technical interview.
+Barbara | 00:34
+ Okay.
+Lewis | 00:36
+ Okay? We're going to split it into two halves. So the practice... But I talked to someone who hires programmers for Angler and JavaScript. So I had a conversation and I just asked some questions so we can do that.
+Barbara | 00:54
+ Okay.
+Lewis | 00:54
+ Afterwards as well. So that was really handy. And, let's get straight into it. So I'm going to present you with, some code snippets and do not worry, you can definitely do this, okay? You can definitely do these scenarios.
+Okay? Yeah. Trust me, you can absolutely do them. Okay, but first of all, what have you done this morning? What have you been up to?
+Barbara | 01:27
+ AII take my daughter to the to school, and my son is here because he was he's sick. He has a stomach pain. He woke up at three in the morning. So.
+Lewis | 01:49
+ Yes...
+Barbara | 01:49
+ I haven't slept a lot today. He just woke up now, and I told him to put on the TV because I have a class, and when I'm finished, I will be with you. Do you need anything from here? He's...
+I think he's watching Pokemon.
+Lewis | 02:16
+ Very cool, open ones, great, and I'm sure you're younger than me, right? I'm sure you're younger than me.
+Barbara | 02:24
+ Me? Younger than you?
+Lewis | 02:25
+ Yeah. No, I remember now. I think you're younger than me, but you're a little bit older than...
+Barbara | 02:32
+ I think...
+Lewis | 02:33
+ Me, I...
+Barbara | 02:33
+ I'm older. How old are you?
+Lewis | 02:36
+ Yeah, I think you told me before. 38, 38...
+Barbara | 02:38
+ I'm older, I'm 46...
+Lewis | 02:41
+ I now I remember we had this conversation...
+Barbara | 02:47
+ I have...
+Lewis | 02:48
+ Before because I thought you were...
+Barbara | 02:49
+ Good genetics.
+Lewis | 02:53
+ Yes. So you were a little bit too old for Pokemon. I think...
+Barbara | 02:58
+ Yeah, when Pokemon went out, I was a teenager, so I heard about Pokemon, but I'm not a fan, I'm watching Pokemon now. Okay? I have my favorite Pokemon or [Laughter] things like that, but not when I was a kid because it went Pokemon.
+I think this year is the 30th anniversary because there are special trading card collections that we are searching for because it's really rare. It's the 30th anniversary. So I was 16 years old. I was a bit older. My brother is a fan.
+So he did watch Pokemon. Not really a fan, but he did what Pokemon when we were kids, but I was not interested.
+Lewis | 04:08
+ I was the generation. I was the prime...
+Barbara | 04:13
+ Yes.
+Lewis | 04:13
+ Age for Pokemon when it came out, and it was fantastic...
+Barbara | 04:18
+ Did you play...?
+Lewis | 04:19
+ It was...
+Barbara | 04:20
+ In Nemboy, everything?
+Lewis | 04:22
+ Everything. Yes.
+Barbara | 04:24
+ I remember my brother playing on the Game Boy.
+Lewis | 04:29
+ Yeah, it was fantastic. We all had Game Boys already. Everybody had Game Boys. They've been out a while, and then my friend had Pokemon from Japan, and I remember playing it with him on a coach. We were on a school trip, and I was like, "This is amazing." It was in Japanese. It hadn't come out yet in England.
+Then, I think... I don't know, the next few years were just Pokemon and the link cable connecting by the link cable. You had a... Cable between...
+Barbara | 05:02
+ Yeah.
+Lewis | 05:02
+ Game Boys? Yeah, and trading them. Trading cards, but mainly the game. We were more into the game, but I think people are more into the cards now, way more.
+Barbara | 05:14
+ My son...
+Lewis | 05:15
+ Because the...
+Barbara | 05:15
+ Is both game cards and TV series and books and everything. We are really big fans of Pokemon and Happy House. He has... I don't...
+Lewis | 05:28
+ Did he...?
+Barbara | 05:28
+ Know, maybe...
+Lewis | 05:28
+ Play a...
+Barbara | 05:30
+ Thousand training cards when I... He has like four or five albums. It's good. So...
+Lewis | 05:43
+ That's correct...
+Barbara | 05:43
+ Every time I sit, I think what a waste of money. [Laughter]...
+Lewis | 05:51
+ Of you. I would say, no...
+Barbara | 05:57
+ It's an inversion.
+Lewis | 05:58
+ Because Nintendo...
+Barbara | 05:58
+ He says it's an inversion, ma'am. I can't sell it, and I will be rich one day.
+Lewis | 06:06
+ Because you have to think every day how many Pokemon cards are being...
+Barbara | 06:10
+ Yeah...
+Lewis | 06:10
+ Destroyed, how many? And...
+Barbara | 06:13
+ How many...
+Lewis | 06:14
+ They're not going...
+Barbara | 06:14
+ Mothers get tired of seeing the Pokemon carts through the house and put them away? Yeah, I can. I can see that happening.
+Lewis | 06:26
+ I still have all my Nintendo consoles in my... Attic. In the attic, I have all the Nintendo consoles. I have all my consoles from a child. I used to obviously collect them, and so now I think my Super Nintendo is worth $200, I think.
+We paid $200 pounds originally. So it's Pokemon even bigger.
+Barbara | 06:53
+ Yeah, I know.
+Lewis | 06:54
+ Even bigger.
+Barbara | 06:54
+ But it takes a lot of space in my house. We have a lot of Pokemon.
+Lewis | 07:00
+ Yeah.
+Barbara | 07:01
+ We have a lot of legal Lego because my husband was a really big fan of Lego when he was a child, so we have a lot of Lego from when he was younger, and my son when he's Christmas or birthday or something, he only asked for Lego and Pokemon. We have a picture made from Lego.
+Lewis | 07:35
+ I have to ask, are you a collector family do are you a family that, like, loves to collect?
+Barbara | 07:40
+ I'm not a collector, but my family is a collector. Not a proper collector, because we don't open the boxes and we play with everything.
+Lewis | 07:55
+ O okay. Yeah.
+Barbara | 07:55
+ Okay? We have...
+Lewis | 07:56
+ Yeah.
+Barbara | 07:56
+ We have a lot. When I say a lot of Lego, people don't believe me. But we have three boxes, like, soap box boxes full of Lego figurines. Only three of these are only with figurines. We have... I don't know. You name one thing, we have it. We have Animal Mas, we have Star Wars Lego, we have Lord of the Rings Lego, we have Marble Lego, we have Castle, we have Lego City, we have Creator. I don't know.
+Okay? I can tell you.
+I don't know if we have, like, a box. A plastic box like this. Full with the instructions we have. I thought it was.
+Lewis | 09:11
+ I think they...
+Barbara | 09:12
+ We're not allowed of flavor.
+Lewis | 09:15
+ I think they're going to be expensive. The manuals. The manuals are cool, I think.
+Barbara | 09:19
+ Yeah, well this year he hasn't asked for... Yeah, he asked for a dragon. We have four dragons...
+Lewis | 09:30
+ Yeah...
+Barbara | 09:30
+ For another one...
+Lewis | 09:31
+ I would love...
+Barbara | 09:33
+ We have them.
+Lewis | 09:35
+ Wow I would...
+Barbara | 09:35
+ How to train your dragon. We have...
+Lewis | 09:38
+ Yes, of course...
+Barbara | 09:40
+ I don't know how the name is in English the Black Dragon, the K ge...
+Lewis | 09:46
+ Something too...
+Barbara | 09:46
+ Toothless too.
+Lewis | 09:49
+ Sharp. Toothless...
+Barbara | 09:49
+ Toothless. We have...
+Lewis | 09:49
+ Yeah. Toothless. Yeah.
+Barbara | 09:51
+ Toothless. We have two Leco in Yago dragons, and we have one pink one for my daughter because she wanted a pink tower. So we found it in Alis Press because Alis Press has a lot of levels and really good prices.
+Really good quality. So we don't have any... All of our LEGO is... Because we are not...
+Lewis | 10:20
+ Yes...
+Barbara | 10:20
+ Rich. It's very expensive. We have the Mandaloria and ship. We have two. We have the Mandalorian one and the... I think it's Boaffet, the other one who is vertical. We...
+Lewis | 10:42
+ Was slave what's it called slave two or Bo's Fett ship? Slack what is bober fets ship called? I'm sure it's called slave something slave. Yeah, it's called slave.
+Barbara | 10:56
+ Have both of...
+Lewis | 10:58
+ Yeah...
+Barbara | 10:58
+ We have an ex-win. We don't have, fortunately, the Death Star because we don't have...
+Lewis | 11:07
+ That's crazy...
+Barbara | 11:07
+ We have many Death Stars. Small. I think we have one over here. This side is my side of the office, and from here to there is my husband's side. Okay, I have a Death Star, a broken little Yoda. I have a hammer for... I broke or in. All of this is full of... Things like this.
+So I'm in a collector's house.
+Lewis | 11:51
+ So, I would love to know what... I know your son wants a dragon. But what's on the Christmas list this year? What's popular this year? Are your kids asking for anything popular?
+Barbara | 12:05
+ I'm asking them because I need to buy things. It's about Black Friday, so I want to do it now, but they haven't asked for many things. Now my daughter asked for a lot of things, but she always changes. She sees something and I want this and we want to go to another place. I want this.
+My son has asked for a white dragon this time. White Lego dragon. I don't know if we are going to find one. He hasn't... He's in that age that he's too old to ask for toys, but he doesn't want anything.
+It's difficult for... I think he was eleven, but he's going to... His birthday is in March, so he's older eleven. He's in the last year of primary school. Next year he will go to high school. Here we have primary and high school.
+So next year he starts, so it's not difficult. I think he's going to ask for some Nintendo Switch games, I think...
+Lewis | 13:42
+ Yes.
+Barbara | 13:43
+ Maybe...
+Lewis | 13:43
+ Yes.
+Barbara | 13:43
+ One from Pokemon. I don't know. The other day, he asked if he could play. I don't remember the name of the game. It's a very popular game. Fortnite. But I told him that...
+Lewis | 14:04
+ Yes.
+Barbara | 14:05
+ He's not allowed to play Fortnite at night because he's young. I...
+Lewis | 14:08
+ Okay...
+Barbara | 14:08
+ I don't like violence, and I feel like...
+Lewis | 14:13
+ A fair enough.
+Barbara | 14:16
+ It's a really open game. So many...
+Lewis | 14:22
+ Yes...
+Barbara | 14:23
+ Unsolicited people can talk with him. So I want... And he hasn't the proper mental abilities to... Because he's really innocent. He's this time. He's not a teenager, but he's starting to be a teenager.
+So I don't know...
+Lewis | 14:49
+ If I could recommend... I don't know if he plays these kinds of games, but maybe he's at the age. I'm just thinking about how old... When I was eleven, I was on adventure.
+Barbara | 15:01
+ I wanted I want him to play Slack yeah, I...
+Lewis | 15:07
+ Exactly.
+Barbara | 15:07
+ Think he's...
+Lewis | 15:08
+ Yes...
+Barbara | 15:08
+ Going to like it, but I don't know. I think we can make him interested in Canva because he lies in the fantasy a lot.
+Lewis | 15:23
+ May I ask? Because video games are quite expensive, and I might be a bit naughty about what I'm about to tell you, but what kind of PCs do you have in the house? What kind of... Do you have any computers? Yes. Do you have any computers with...
+Barbara | 15:35
+ Yeah...
+Lewis | 15:35
+ Graphics cards?
+Barbara | 15:36
+ We have a gamer computer here. He's my husband. He has two big screens. I don't know which computer is right now because we've been changing and upgrading it each year. We upgrade is he has for a an upgrade for Christmas for his computer.
+So we changed the graphic system in last year I put more RAM we changed the motherboard. I can't tell you which computer is, because it's. It's a Frankenstein.
+Lewis | 16:23
+ Yeah, no problem. So...
+Barbara | 16:24
+ And he ask.
+Lewis | 16:25
+ May I please ask you, please...
+Barbara | 16:26
+ He plays out...
+Lewis | 16:29
+ Does he play a lot of Switch games? Or does he play Switch games on the PC or just the...?
+Barbara | 16:35
+ He likes like role playing. He loves a Baldos state and this kind...
+Lewis | 16:46
+ Yes...
+Barbara | 16:46
+ Of games, he's not like...
+Lewis | 16:48
+ But what? What I'd say.
+Barbara | 16:50
+ For example, like shooting. He doesn't like that kind. Hes like stories. And he played a lot of lo ll l...
+Lewis | 17:06
+ Legal legends. Yeah...
+Barbara | 17:07
+ But I have a talk with him because when you start playing ll you are you can't stop it and you can and it's really aggressive. And so he played with his friends.
+Lewis | 17:27
+ May I ask, does he play, how can I, switch games on the PC?
+Barbara | 17:36
+ Switch like Nintendo Switch. Do you mean me? No.
+Lewis | 17:44
+ I did this for my sister because she's... I bought my niece Nintendo Switches in Japan, and my sister was annoyed at how much the games cost. So I showed her how to get all the games for free.
+Barbara | 17:59
+ Okay...
+Lewis | 18:01
+ Yeah, just to let you know, would you like to see how...?
+Barbara | 18:03
+ Yeah, I mean, but we...
+Lewis | 18:06
+ Okay.
+Barbara | 18:06
+ Don't allow him to play on the computer because we are... My son is really nervous, so he has very limited access to screens, okay?
+Lewis | 18:24
+ Okay. Yes. Yes. Then...
+Barbara | 18:26
+ He isn't allowed to play on the computer in the PC. My husband has a PC. I have a Mac, and he can't touch it. He can touch my computer. He's not allowed to talk to it, so he plays with his tablet and a Nintendo, and he has two hours per day, only on weekends.
+So because if we allow him, he becomes really nervous and really not aggressive, but I don't know how to say it, but you see, his brain is tingling for all the stimulation.
+Lewis | 19:19
+ Well, would you like me to show you my recommendations...?
+Barbara | 19:22
+ Yeah, but...
+Lewis | 19:22
+ For relaxing family games?
+Barbara | 19:24
+ Yeah, I love that I have...
+Lewis | 19:28
+ Yeah, okay, so th the.
+Barbara | 19:29
+ The Nintendo DS the one...
+Lewis | 19:34
+ Nice. Yes.
+Barbara | 19:35
+ We have this with free games because we put a SD card, and we fill the SD card with free games so they play Pokemon and some Nintendo and dogs and things like that for my daughter.
+Lewis | 20:00
+ So the first game I highly recommend. I love things called Click and Point Adventure, so it's when it's like a storybook, but you can click, and the characters talk, and it has a magical children's story, and I played them with my nieces. It's quite imaginative. So I'll share the screen.
+Barbara | 20:22
+ It's difficult because I need it to be translated to Spanish. Because they don't speak proper English because they are young, and I'm not paying for English lessons now. I will pay when they are on there.
+Lewis | 20:42
+ The Broken Age has a Spanish version. Check the game about shows in... Spanish fully. No, it doesn't have voice acting, but the game is in Spanish.
+Barbara | 20:57
+ But the... The writing is... Yeah...
+Lewis | 21:01
+ Yes. So let me share the screen. Now, I actually Kickstarter this game, the game I'm about to show you, it was a Kickstarter game by a famous company called Double Fine. Here we go. It's called Broken Age, and it's a storybook game, and you can either play it on a tennis down a little bit sorry, with your mouse or with your fingers on an iPad or on a switch...
+Barbara | 21:40
+ I'm okay.
+Lewis | 21:40
+ Or your PC, and it's great to play as a family at night. Cozy Duck. You play as these two characters, and you swap between them at will whenever you want. There's...
+Speaker 3 | 21:52
+ Hey...
+Lewis | 21:53
+ Two stories happening.
+Speaker 3 | 21:54
+ Rise and shine. Soh.
+Barbara | 21:55
+ You better get up...
+Lewis | 21:57
+ And it...
+Barbara | 21:57
+ I'm almost...
+Lewis | 21:57
+ Might not appear like...
+Barbara | 21:58
+ Off duty.
+Lewis | 21:58
+ It... But you...
+Speaker 3 | 21:59
+ Your Loom's going to be here...
+Lewis | 21:59
+ Press on things and...
+Speaker 3 | 22:00
+ Soon and you know how she is.
+Lewis | 22:00
+ They activate, and it's all a puzzle. It's all a puzzle, and...
+Speaker 3 | 22:06
+ Have a great day.
+Lewis | 22:08
+ I will send you the file.
+Barbara | 22:09
+ Here's my little angel...
+Lewis | 22:09
+ I have the file, so I'll send you the file...
+Barbara | 22:11
+ I want this for...
+Lewis | 22:12
+ So you have it.
+Barbara | 22:13
+ Me. I love...
+Lewis | 22:15
+ Yes.
+Barbara | 22:15
+ Spaceman this morning.
+Lewis | 22:16
+ Yeah...
+Barbara | 22:17
+ I hope no bad...
+Lewis | 22:18
+ I'll put it. I think I already...
+Barbara | 22:18
+ Tinker fairies came and...
+Lewis | 22:19
+ Have it...
+Barbara | 22:19
+ Went your bed during the night.
+Lewis | 22:20
+ On GitHub, actually, but I'll send you the link so you can download it.
+Barbara | 22:24
+ Computer come on and get up.
+Lewis | 22:25
+ It's terrific...
+Barbara | 22:25
+ Shay lots of important...
+Lewis | 22:26
+ A great story.
+Speaker 4 | 22:28
+ To go on today. Ship's computer.
+Lewis | 22:31
+ This is the boy and it's all hand drawn. This is the girl's version...
+Barbara | 22:38
+ Something about abouts.
+Speaker 4 | 22:40
+ Now why you need to take these. I don't need any really.
+Barbara | 22:46
+ I don't know how to say but I love to hear forever they are designed.
+Speaker 4 | 22:51
+ Doing down here I'm an offering for the maiden's feast. You can't...
+Lewis | 22:55
+ I think. I love...
+Speaker 4 | 22:56
+ Tell. Jeeze...
+Lewis | 22:57
+ This game. I'm...
+Speaker 4 | 22:57
+ It's worse than I thought.
+Lewis | 22:58
+ Thinking about playing it again now. This is great as a bedtime game...
+Speaker 4 | 23:02
+ Kind of shabby...
+Lewis | 23:03
+ But from...
+Speaker 4 | 23:03
+ Looking for...
+Lewis | 23:03
+ The same...
+Speaker 4 | 23:03
+ A maiden's...
+Lewis | 23:04
+ Company called Double...
+Speaker 4 | 23:05
+ Feast. Hey...
+Lewis | 23:05
+ Flying, they...
+Speaker 4 | 23:05
+ I can't...
+Lewis | 23:06
+ Have another...
+Speaker 4 | 23:06
+ Help the way...
+Lewis | 23:06
+ Game called...
+Speaker 4 | 23:06
+ I look. No, I mean the broken bird...
+Lewis | 23:09
+ Not Coststant...
+Speaker 4 | 23:09
+ Cages and feathers. Yeah, well...
+Lewis | 23:12
+ Double Fine.
+Speaker 4 | 23:12
+ That's because the feast is over. Need help...
+Lewis | 23:17
+ Game list...
+Speaker 4 | 23:17
+ Cleaning up? Why bother? Well...
+Lewis | 23:19
+ Sorry.
+Speaker 4 | 23:19
+ It's just kind of a mess down here, so am I... That's why I like it.
+Lewis | 23:24
+ Custom quest...
+Speaker 4 | 23:26
+ If the feast is over, what are...
+Lewis | 23:28
+ GE Angler...
+Speaker 4 | 23:28
+ You doing here? Rub it in, why don't you? I'm...
+Lewis | 23:31
+ Socker knots for the best...
+Speaker 4 | 23:31
+ Still here...
+Lewis | 23:32
+ One ever.
+Speaker 4 | 23:32
+ Because I didn't get picked. Okay...
+Lewis | 23:35
+ I think it's now...
+Speaker 4 | 23:37
+ Look on the bright side, you didn't get eaten by a monster. I'd rather do that than...
+Lewis | 23:41
+ A go...
+Speaker 4 | 23:41
+ Face my family right now. Whom I'm kidding? They've probably already jumped off a cloud in shame by now. I was in a Maiden's Feast too, just today, in fact. Really?
+Lewis | 23:55
+ Sorry. So, once...
+Speaker 4 | 23:56
+ You didn't get...
+Lewis | 23:56
+ Again, which...
+Speaker 4 | 23:57
+ Picked either.
+Lewis | 23:57
+ One is too play?
+Barbara | 23:58
+ I can. Can you please? I got mu.
+Speaker 4 | 24:02
+ And I opened up a fight and got away.
+Lewis | 24:04
+ Yes, the game is absolutely amazing, and I highly recommend it, and I'll send it over to you after the lesson. It's all the puzzles you can do, right? You can solve them.
+Barbara | 24:22
+ Okay...
+Lewis | 24:22
+ Them. But it's great to read with the children. It's already got inbuilt Spanish text and Spanish, options. I'll see if there's an actual Spanish file, but Double Fine is the company that make beautiful games, absolutely beautiful games, and their masterpiece is called Psychonauts.
+And it's basically Miro Super Miro, but beautifully drawn, absolutely beautifully drawn. Double Fine. So I highly recommend for children playing with children. I'll show you the psychoats. In psychoauts, you enter the brain of other people, maybe your sports teacher, maybe your, I don't know, your the chef and or a dentist. Psychoauts entering the mind of the dentist. Here we go.
+So there for here we go. So this level here, you're tri. You're inside the brain of a dentist, but the dentist doesn't know it, and you're trying to trick him, but then he slowly discovers. Here we...
+Barbara | 25:44
+ Bus, but...
+Lewis | 25:44
+ Go. He's...
+Barbara | 25:44
+ He's one of our most improved.
+Lewis | 25:46
+ They're going to present an award to the dentist...
+Barbara | 25:49
+ Congratulations to...
+Lewis | 25:49
+ In his own mind, in his own dream.
+Barbara | 25:50
+ Caligosto Loboto.
+Lewis | 25:53
+ Employee of the year...
+Speaker 3 | 25:56
+ Way to go, Cal. You're going to love this vacation package... Jealous.
+Lewis | 26:03
+ This game...
+Speaker 3 | 26:04
+ I've never won...
+Lewis | 26:04
+ I bought shares in so...
+Speaker 3 | 26:05
+ Anything or have you been on vacation?
+Lewis | 26:07
+ They did another...
+Speaker 3 | 26:08
+ I don't have to go on a boat, do...
+Lewis | 26:09
+ How can I say...?
+Barbara | 26:11
+ No, darling, yeah...
+Lewis | 26:12
+ Kickstarter on Figma and I...
+Barbara | 26:14
+ All you...
+Lewis | 26:14
+ Was part of...
+Barbara | 26:14
+ Need to...
+Lewis | 26:14
+ What the back is...
+Barbara | 26:15
+ Do is...
+Lewis | 26:15
+ So I got...
+Barbara | 26:15
+ Get this vacation request.
+Lewis | 26:16
+ Only a little bit returned.
+Barbara | 26:17
+ Can you please pull the bell? It's... Because I heard it... Higher than you, so I can't hear you if...
+Lewis | 26:27
+ Okay.
+Barbara | 26:27
+ The sun is...
+Lewis | 26:27
+ Sorry. Sorry.
+Barbara | 26:28
+ On. I don't know how, I don't know why, but it looks... I love the art of these games.
+Lewis | 26:39
+ Yes.
+Barbara | 26:39
+ I don't know if my...
+Lewis | 26:40
+ So as the game...
+Barbara | 26:40
+ Kids are...
+Lewis | 26:41
+ Goes on...
+Barbara | 26:41
+ Going to...
+Lewis | 26:41
+ It agains...
+Barbara | 26:41
+ Love it. I'm going to say because they are really common. They don't like alternative-looking. They are...
+Lewis | 26:59
+ Okay.
+Barbara | 27:00
+ Used to Super... Miro. Are the usual are 3D like now like are bright colors and plain and like Pokemon or I don't know.
+Lewis | 27:16
+ My nieces are the same. They played this game when they were six. And it plays like... I know it doesn't look like it here, but if we go a little bit forward.
+Barbara | 27:28
+ I will try. I will show them and let's see if they like it, but I'm not sure because they are really picky and when they I try to watch with them. E Studio Gily. Do you know Phil? I love studio ge. I did several papers at the university about studio. Gaby and my children doesn't like sty. I'm going to kick them from the family of them because they don't like toto...
+Lewis | 28:07
+ Wow. Wow. Interestingm.
+Barbara | 28:09
+ Because this is not appealing for them, so they need it's a bit complicated because they are my son has HDID my ADHD, okay? And...
+Lewis | 28:29
+ Okay.
+Barbara | 28:29
+ My daughter, she's not diagnosed, but I think she's... So they need really stimulating input. I don't know if I'm explaining. So that's why they have a limited time from screens because...
+Lewis | 28:55
+ Yes.
+Barbara | 28:56
+ They are like little drug addicts too. Their brains react really bad to things. They... Their brains react bad, but they demand it. So it's like an addiction because it's not good for their brains, but they need it.
+So we made an arrangement when they are allowed to... Depends on how the weekend has been... Their behavior during the week gives them more or less time of tablet and Nintendo on the weekends because they can only have it on weekends.
+Lewis | 29:53
+ What about your daughter? Does she like different games? For example, my nieces love houses. A game with a house. So, for example, decorating a house or...
+Barbara | 30:07
+ Yeah, she...
+Lewis | 30:08
+ A village?
+Barbara | 30:08
+ Loves that kind of ands love. Like, can cross this kind of games or like picking small things and all like rainbows and pastel tones and she likes a lot one game. I think it is stupid, but she loves it.
+It's like playing a. A piano. But it's not really a piano. It's like a it's like the link with the guitar for the PlayStation, do you remember? And it has like four four. And you have to play at the time of the Song of the Rhythm. And...
+Lewis | 31:00
+ Like Guitar Hero.
+Barbara | 31:00
+ Yeah, that...
+Lewis | 31:01
+ Or Rock Band?
+Barbara | 31:02
+ Kind of...
+Lewis | 31:03
+ Yeah.
+Barbara | 31:03
+ Games, she loves that kind of game with the tablet. So she plays like Tintin and it's really silly. But she loves that kind of game.
+Lewis | 31:17
+ How about you? What do you play on your Nintendo DS?
+Barbara | 31:19
+ I don't play on the Nintendo DS I used to play. I used to play one really silly game, but I play with my... I have my Nintendo a long time ago when I lived with my friends. So we have two, and we have epic battles with... Do you know which is...?
+Lewis | 31:47
+ Of course. Wow.
+Barbara | 31:47
+ We were really violent with this game. It was really silly. And after that. I lost mine. Nintendo. And it appears I think two years ago so now it's my kids. Interne no, I don't... I like puzzle games and things like that, but I don't play really much. Now I'm playing that game because I don't know why. One of my husband's friends is he's a programmer, and he has done, a game, and we are testing. We are we have test. This is the fourth version of the game.
+And. And. And we. We are turning. This is boring. I'm in a blind spot, I'm in a bed. Then we give him a lot of feedback about the game and it's like, "It's based on a role-playing game." Role-playing game? From books.
+Lewis | 33:04
+ Vampire. No, I don't know it. Vampire masquerade. It sounds familiar, but I don't want to just...
+Barbara | 33:12
+ Here in Spanish, it's really popular.
+Lewis | 33:19
+ Yes. Bloodlines.
+Barbara | 33:22
+ Yeah, so...
+Lewis | 33:24
+ Yeah.
+Barbara | 33:24
+ I have you, my husband, and his friends play a lot.
+Lewis | 33:31
+ Can you see me?
+Barbara | 33:33
+ My husband...
+Lewis | 33:33
+ Okay.
+Barbara | 33:33
+ And his friends played a lot of this game when they were teenagers. They have a. A game who last ten years with the same. They were the same five people playing together in this. I mean, in this game and e during ten years.
+Okay, so they are really e attached to this game and one of his friends the master of the game has done now the this is, it's a web game, okay? It's not for I play in the movie but with the browser the internet browser so it's from is again with vampires and you made child and you are hunting and you have there are two cities at this game there are two cities in the previous version there were three and the previews were only one so we are testing different scenarios.
+And it's a bit boring, but it's a really e addictive game because you can attack another player and you can... Be attacked and when someone attacks you and he can eat you and you lost your one of your child. And you have been improving it. So it's a bit stressful. And you have to earn money and now you have to earn secrets and things to improve your buildings in the city.
+And there is like a princept over the CD. So I play that because I get caught. This last time, this game we started two or three weeks ago, and I told them I don't want to play anymore. I'm TED, and he asked me to please play because you are the only woman who is playing, so I need... Because I'm talking, it's too much testosterone.
+It's too aggressive. Sometimes they are like TED, like children. Because they attack. But if you attack them, they may feel it like a personal attack. It's a game. Sometimes they attack me at 4:00 am and things like that. I don't want to wake up and say that my city has been destroyed and things like that, but I'm playing this game. I don't want to play, but I can't stop.
+Lewis | 37:06
+ I don't know what I'm playing at the moment. I'm not really playing anything because I'm more of a tinkerer. I like to tinker. So for example...
+Barbara | 37:16
+ What a thinker. I don't know.
+Lewis | 37:18
+ I like Tonker is to like to build or to fix or to mod. So I like to get something that shouldnt work like the Nintendo Switch game and get it to work on my mobile phone.
+Barbara | 37:33
+ Okay, yeah. Then. Know.
+Lewis | 37:35
+ So I turned to my... And I don't really play games anymore, but I just get them running...
+Barbara | 37:42
+ Okay.
+Lewis | 37:43
+ Or I get or I model them or in communities and things like that, so I find it way more interesting. I love games, but I just think it's like the puzzle of trying to get it to work that I really enjoy. Yeah, but I think what's the last one I got working? Do you know the PlayStation beta, the PlayStation handheld? I got that, so it completely works on my iPhone.
+Yeah, so I have. I own one anyway, but I don't want to carry it. Well, it's not here in Vietnam, but I don't want to carry my beta around the world or my switch or anything like that. They're in another country, but I just like to figure it out, see how I can do it... And stuff like that.
+Barbara | 38:43
+ It's another kind of game, but it's...
+Lewis | 38:48
+ Yes. Okay, very interesting. So that's the game you play with your husband. What? Do you play with your children?
+Barbara | 38:56
+ I don't play screen games with my children. We like to do a lot of puzzles, really big puzzles. It's Christmas. We have presents. A big puzzle. 2000. So when we finished, we put a mark in them and we hang it on the wall. Know how...
+And with that we do a lot of crafts because my daughter is very crafty. She loves to do things that I miss. She loves to have her hands dirty. So we do...
+Lewis | 39:54
+ Yes.
+Barbara | 39:54
+ Sometimes like clay or we do things like that with stamps and with plastic with cello tape and we could... We do that out of things that they finally end up in the trust. But she loves to do things like that, so...
+And we do like... I don't know who...
+Lewis | 40:33
+ Yes.
+Barbara | 40:33
+ Bracelets. Yeah...
+Lewis | 40:33
+ Bracelets, bra.
+Barbara | 40:35
+ So, like, bracelets or necklaces or diamond paints, you know, with the small diamonds, things like that.
+Lewis | 40:50
+ What about for your wider family? So at Christmas what do you and if anyone comes round what is your whole family game or group friend game, board...
+Barbara | 41:02
+ In my family...
+Lewis | 41:03
+ Game or...
+Barbara | 41:03
+ We play a e virus. Do you know Slack like a board game, but it's not a board because it's with cards? It's a card game.
+Lewis | 41:17
+ Is it co-ed? Did you say...?
+Barbara | 41:18
+ Virus, yeah, do you know which game is...?
+Lewis | 41:22
+ No. No.
+Barbara | 41:22
+ We? We...
+Lewis | 41:22
+ W what? What...
+Barbara | 41:23
+ We love to play...
+Lewis | 41:23
+ You do in Virus.
+Barbara | 41:24
+ Board games. Okay, so we have many... Not really much, but we have several organs. Now Virus is good because we are arriving at the age when we can play games for other people because before the games we played, we played Catan before we had a junior Catan because I love to play Catan with my friends. We play a lot of Catan. We get mad and we become aggressive because with my friends we always... We are really competitive.
+Catan is a game that seems to be quiet, but it takes the worst out of people. But I love it. A virus is a game. It's a card game. You have three cards. They are organs, virus, and medicine.
+The aim of the game is... You need to build it's like a corpse, but it's not a corpse. You need to put four organs on your side on your table open. When you put an organ, the next player can put a virus on your organ and you...
+If you get two viruses, they organize, and you need to put another one, and you can vaccine and medicine, and you can steal another organ. There are several cards because it's a card game. We love sprouting kittens. Do you know splot kittens? We play... In my family at Christmas, we play... How do you say we go...?
+I think it's called. We call them the worldwolves.
+Lewis | 43:48
+ Is this when everybody is lying?
+Barbara | 43:50
+ Is. Is the. There is a wordwolf who is dying, who is killing and is a hunter...
+Lewis | 43:58
+ Yes.
+Barbara | 43:59
+ Who has to figure out which one is the killer? There is a child...
+Lewis | 44:05
+ How did...
+Barbara | 44:05
+ The little girl who...
+Lewis | 44:06
+ You know?
+Barbara | 44:06
+ Sees but can't speak. There are several different characters, and depending on how many players there are, there are more characters or less characters. We played the impostor and everybody...
+Lewis | 44:32
+ Yes. That's a great game.
+Barbara | 44:34
+ My son is really good at impostor. He's a really good liar. Yeah, so we play...
+Lewis | 44:43
+ Intellence. Intelligence...
+Barbara | 44:44
+ Not many with an internal... We like to play like this, so we... But for example, the Impostor we play when we are with my friends. My friends have kids, and they are more or less the same age as my children, so it's a game we can play together with them because when we start to play other games, they say we want to play, and if it's more difficult, they can play us.
+The Impostor, I think, is a good game to play with kids because it's easy for them. You take an easy walk.
+Lewis | 45:35
+ Would you like me to show you the game? That's great for language, so great for English communication, but you can do it in...
+Barbara | 45:42
+ Okay?
+Lewis | 45:42
+ Spanish as well. It is. Okay, so, still. So I don't know if I've shown...
+Barbara | 45:49
+ Is the...
+Lewis | 45:49
+ You this game?
+Barbara | 45:50
+ Game when...
+Lewis | 45:50
+ I don't...
+Barbara | 45:50
+ You put...
+Lewis | 45:51
+ Think so.
+Barbara | 45:51
+ The word here.
+Lewis | 45:54
+ No, this is a true family game. Yes...
+Barbara | 45:56
+ Yeah,
+Lewis | 45:56
+ Game. And like, and I'll get it up now...
+Barbara | 45:59
+ We played...
+Lewis | 45:59
+ But it's...
+Barbara | 46:00
+ This game with my family. Yeah, we do like papers. This is a paper we rate... Put it in a salad and we take and we put on...
+Lewis | 46:23
+ Yes, okay, I'm going to send you a little link because you'll actually need a little PDF to play this game. It's a team game, which is great for families.
+Barbara | 46:34
+ I need family games because I love to play cards against humanity but I can play it with my kids.
+Lewis | 46:45
+ Yes...
+Barbara | 46:47
+ So we need...
+Lewis | 46:48
+ Okay, so I just sent you a link. Sorry, if you could open up the link, hopefully, I didn't misspell it. Yes. Bomanel.com. Okay, and I get... The link is Waio who has this stuff at Diego. So basically what the game is an asymmetrical game. So you have half the game and I have half the game and vice versa. So what we have to do is we have to diffuse a bomb.
+Normally only one of us can see the bomb. This is for your eyes only. You are not allowed to look at the bomb. Diffusal manual. So I'm not supposed to be able to look at the bomb, but you have the manual.
+Okay, so I have to describe the bomb. So I would say, "Hey, Barbara, I have three modules, and one of them is the wire module." So you would look through the manual for the wires and you would then read the manual on how to diffuse the bomb.
+Barbara | 48:04
+ Okay.
+Lewis | 48:04
+ Because I'm not allowed to see the manual. And we would help each other. And so, for example, I would say, it's got five wires. And you say you obviously can't sing. So you would be like, "Is there any red win? How many black wins is the first one?" This and we...
+It's good for communication. The best thing is the manual... There is in English, but it's in every language...
+Barbara | 48:29
+ Okay, yeah...
+Lewis | 48:31
+ So it is.
+Barbara | 48:32
+ I think it's a good game. Yeah. We. We're gonna. We gonna enjoy it.
+Lewis | 48:35
+ Yeah, I will. I have the... I'll give you... I put up... Because I do this with English students on preple so people that need a lot of pressure. We do this as an exercise because, as you probably can see, the manual... You have to read through it and communicate effectively, which is absolutely great. Can I do this? I don't know. No, I can do the form a little bit. Go to... I remember the manual.
+But it's a good game. It's a very good game. The thing is, if one of you can be on the bomb and then the rest of the family can be looking for manuals, and then you walk over. So, yeah, I highly recommend this game.
+I'll get you the file now so you have it here. Go. GitHub to... One second downloads... He got... I have maybe five students that love this game. When we finish a lesson, we may some time because they are at three o'clock in the morning. Two o'clock in the morning, their lessons... We play for about an hour.
+So we do a lesson and then we'll play for an hour. I have three students that... Here we go. So here's this is my GitHub and I put a version on there. So you have... Now you have the game as well. You just need to unzip it and you don't even install it. Such a lightweight program, which is fantastic.
+Barbara | 50:43
+ Okay.
+Lewis | 50:43
+ Yeah, that's really good. Would you like to have a go? Would you like to see how it plays? Yeah. So what we'll do is we'll do it with you. Has the manual, and I... Because I already have the... Bomb open.
+Barbara | 51:00
+ Okay.
+Lewis | 51:01
+ But if you and if you download the dot the compressed file, the top compressed file and then unzip it and you can just open it, which is very handy. Yeah, 2222.
+Barbara | 51:19
+ I don't know. They keep talking...
+Lewis | 51:21
+ I mean...
+Barbara | 51:21
+ On nobody's clothes.
+Lewis | 51:24
+ Exactly, yes, the top file. Then when it's downloaded, just unzip it. So decompress it and it's good to go. It has all the manuals in the folder as...
+Barbara | 51:36
+ It's all right.
+Lewis | 51:36
+ Well. Even the Spanish folder. Yeah. So you just have to compress it.
+Barbara | 51:40
+ I don't know if I can decompress the RD because I have problems with rare archives.
+Lewis | 51:48
+ Okay, what compression software do you...
+Barbara | 51:52
+ The. The Mac OS. So I the compress. Sip. But I don't have a A specific.
+Lewis | 52:02
+ Sorry, yes, if that's for if you if you're a little if you're a Mac, how can I say that that's the Windows version. Sorry, what kind of Mac computer do you have? Do you have a M chip?
+Barbara | 52:17
+ No, I have an inter...
+Lewis | 52:20
+ Okay, it's fine then. Yeah, it should be fine.
+Barbara | 52:23
+ EII can't I don't know, I can't start. It's because III format my computer I don't know some time in ago so I lost all my things that I have installed and I haven't needed to...
+Lewis | 52:50
+ No problem...
+Barbara | 52:51
+ The compress anything raw either. Compress easily. So, zip is not a problem but...
+Lewis | 53:00
+ Exactly.
+Barbara | 53:00
+ Where I need to install something special and I don't really...
+Lewis | 53:06
+ Okay, yeah, so no problem, we can work. I can stop sharing this screen and we can just do it like this. So, for example, if you have the manual, I can explain the bond to you. So, it's no problem at all. Okay...
+Barbara | 53:21
+ Okay...
+Lewis | 53:23
+ So, for example...
+Barbara | 53:24
+ Quite I...
+Lewis | 53:26
+ I have a wire module.
+Barbara | 53:37
+ Where is it? It's in the manual. How do I...?
+Lewis | 53:42
+ I send you the manual in the chatboommanol.com...
+Barbara | 53:46
+ Yeah, but...
+Lewis | 53:46
+ So it'll be a PDF.
+Barbara | 53:49
+ I can see here the PDF. Yeah.
+Lewis | 53:55
+ You can see it, yeah, so...
+Barbara | 53:57
+ Section 1 modules. Modules can be identified by... Yeah, okay...
+Lewis | 54:02
+ Okay, so let's go. So here we go, so I'm sure it's going to be wires. Here we go.
+Barbara | 54:09
+ I have the instructions. I don't... I'm seeing the bot...
+Lewis | 54:13
+ Yeah, you can't see the bot. Yes. You can't see the bot? Yeah. So, I don't have any wires, but I have a button...
+Barbara | 54:22
+ A button, okay? I need to...
+Lewis | 54:25
+ A big button.
+Barbara | 54:26
+ Okay, big button.
+I don't find it.
+Lewis | 54:55
+ It's that I think it's the first few pages. In fact, let me open up the bond manual so it's a big button bond manual.
+Barbara | 55:04
+ The first is the wires at the bottom. Yeah, I...
+Lewis | 55:10
+ Yes...
+Barbara | 55:11
+ Missed it. Okay, you...
+If the button is blue, no, your button is...
+Lewis | 55:24
+ The is and it says press...
+Barbara | 55:33
+ The button is red and the s one. No, hold the button and refer to releasing a hel button releasing.
+Lewis | 55:42
+ Okay, the color is yellow.
+Barbara | 55:45
+ Okay. Yellow release when the countdown timer has five in any position.
+Lewis | 55:53
+ Okay, it all done very good. The next one is symbols. I have four symbols, so it's a...
+Barbara | 55:58
+ Okay, yeah, I...
+Lewis | 55:59
+ Different page.
+Barbara | 55:59
+ Have it.
+Lewis | 56:01
+ Okay, and so, would you like to know how to do the task?
+Barbara | 56:11
+ Only one corner below has four resembles from the cable. There's the four button in the order theem appeal from top to bottom. Okay. So I...
+Lewis | 56:20
+ Okay, so...
+Barbara | 56:20
+ Need to look for the symbols in the columns and tell you in which order they are operating?
+Lewis | 56:27
+ Exactly, so I'll give you what I have here. So I have a circle with a line. It looks like a tennis racket.
+Barbara | 56:36
+ Okay...
+Lewis | 56:37
+ Okay. A tennis racket. Then I have a upside down question mark...
+Barbara | 56:41
+ A tennis racket.
+Lewis | 56:42
+ Upside down...
+Barbara | 56:45
+ Okay, yeah...
+Lewis | 56:46
+ O with a line. Next is a upside down question mark, and then a white star. A backward C with a dot...
+Barbara | 57:01
+ Okay.
+Lewis | 57:01
+ In the middle, backward with a dot.
+Barbara | 57:03
+ The first one is the racket.
+Lewis | 57:06
+ Okay. YM...
+Barbara | 57:06
+ The second one is the C the backwards. The third one is the star. And the fourth one is the customar.
+Lewis | 57:19
+ Yes, thank you very much. The next I have the grids, the mazes. So it's a different page, and it's a maze.
+Barbara | 57:46
+ Amaze. Okay, I found the plate. Canmaze one. Okay, so you have to tell me where the marks are.
+Lewis | 58:04
+ Yes, so the first mark I'll give you the coordinates are X2, sorry, XX2, Y1.
+Barbara | 58:12
+ Xit is vertical or horizontal. Inman...
+Lewis | 58:16
+ Horizontal ax is horizontal... X is 2Y one and Y1.
+Barbara | 58:24
+ Okay, two on one.
+Lewis | 58:25
+ Okay. And then the second marker is X2Y6.
+Barbara | 58:27
+ Yeah, I...
+Lewis | 58:34
+ So the same...
+Barbara | 58:34
+ Have it.
+Lewis | 58:34
+ Column my starting position is, X4, why 3?
+Barbara | 58:50
+ Yeah...
+Lewis | 58:52
+ And I need to get to X2Y3...
+Barbara | 58:57
+ Okay, and you have to pass through the through...
+Lewis | 59:04
+ Yes. I can't see the maze. I can't see the...
+Barbara | 59:10
+ Okay? And ten t and. Okay, and so one to...
+Lewis | 59:23
+ Yes.
+Barbara | 59:23
+ The left...
+Lewis | 59:23
+ So I can't... It exploded... The bomb.
+Barbara | 59:28
+ Because we... Yeah, okay...
+Lewis | 59:31
+ Yeah.
+Barbara | 59:34
+ We take too much...
+Lewis | 59:35
+ So to be honest, I think we could have done it. I think we were only too... I could have guessed, I think. Discovered... That twice, I think. But. But, yeah, this game is a huge hit, with a few of the students. They, we play maybe once a week. Once a week, they we do the lesson and then we do this game. And, it helps, with the students that have difficulty with clear communication because it really makes you have to be efficient because it gets much harder.
+And we swap because they can obviously, then they can practice describing the...
+Barbara | 60:26
+ Yeah...
+Lewis | 60:26
+ Symbols. And then there's a module about words, which is very confusing. But yeah, it's quite a hit this one. Yes, yeah. So, what do you have planned for the rest of the daym?
+Barbara | 60:43
+ I'm going to check if my son is still alive. No, I want to... My plan for today before this happened was to start studying a bit of React.
+Lewis | 61:16
+ Okay.
+Barbara | 61:16
+ But I think I'm going to watch Pokemon instead of...
+Lewis | 61:23
+ Have you seen the first Pokemon movie? Have you...?
+Barbara | 61:27
+ I don't...
+Lewis | 61:27
+ Seen it?
+Barbara | 61:27
+ I've seen a lot of Pokemon movies. They are all the same for me.
+Lewis | 61:34
+ The first one is amazing, the first one is sad in a good way because pic you, I won't spoil...
+Barbara | 61:41
+ Isn't the one that...
+Lives leaves us live and...
+Lewis | 61:50
+ No. I...
+Barbara | 61:51
+ That's in...
+Lewis | 61:52
+ I can't. It's very...
+Barbara | 61:52
+ The series in the series.
+Lewis | 61:55
+ Yes...
+Barbara | 61:55
+ Yeah...
+Lewis | 61:56
+ I think so...
+Barbara | 61:56
+ My son cried a lot with Pikachu leaving us.
+Lewis | 62:00
+ But I'll give you the title of the movie. I think it's Pokemon the movie. Pokemon the Movie. And I believe it's me two Strikes Back...
+Barbara | 62:18
+ I don't know, maybe we...
+Lewis | 62:20
+ You two Strikes Back.
+Barbara | 62:21
+ Have watched it. I don't know, because we've watched a lot of okay, 2 met con ta. I think we've seen it because it's liking 3.
+Lewis | 62:51
+ Sorry... What's the f?
+Barbara | 62:54
+ You are talking about Pokemons, the movie Metu versus Mill 1999. I think that's the one you are.
+Lewis | 63:06
+ Yes. It was just remade in 3D. It's still called me two strikes back in English. But in, they remade it in 3D but the first one is amazing, but yes, you've probably seen it then...
+Barbara | 63:25
+ I've seen...
+Lewis | 63:25
+ You've seen it in 3D. No...
+Barbara | 63:26
+ Some movies with me and you too. I don't know if it's this one or. But we can watch it now if it's on Netflix or...
+Lewis | 63:37
+ Okay, I think so I think...
+Barbara | 63:40
+ I don't...
+Lewis | 63:41
+ It's on...
+Barbara | 63:41
+ Know, because they are changing...
+Lewis | 63:42
+ Netflix. He asked.
+Barbara | 63:42
+ Always. Sometimes it's in Netflix, sometimes it's in Prime. They are changing. They are shooting.
+Lewis | 63:50
+ Yes, today well, not today, this week I've changed gym, so, and it's fantastic, my body is... Aching. It's a much better gym because, it had it's empty...
+Barbara | 64:09
+ Okay.
+Lewis | 64:11
+ And it has very good punching bags, and I love punching. So I get to do a workout, and then because there's nobody there, I get to do a kickboxing workout... As well. Alone. So my body feels fa. Fantastic. Absolutely fantastic. Yeah.
+Barbara | 64:31
+ So tomorrow I'm going to, karate, m competition.
+Lewis | 64:42
+ Your. Your...
+Barbara | 64:42
+ My son...
+Lewis | 64:43
+ Son is...
+Barbara | 64:43
+ Is competing here tomorrow. I think the stomach ache, maybe it's because he's nervous, because he went to training yesterday, and when we finished, when we arrived home, he started saying, "My stomach hurts. I don't want to have dinner."
+I think maybe it's because he's nervous for the competition because his... Is not coming because there...
+Lewis | 65:21
+ Yes.
+Barbara | 65:21
+ There is another competition at the same time in another place. So he has two sons, the masters, and he's really good at kata. He's the Spanish this year is the second in Spain, but he has been the first one in Spain for several years in his category because he's 60. I don't know, he's old.
+Okay, it's like senior, and there is a younger one, senior, who is the... The fighting...
+Lewis | 66:08
+ Hey...
+Barbara | 66:08
+ They both are going to the other competitions. So my son is going to be with the partner of the Hudsonse because he competes in pairs, and the daughter of the senior so he's not really confident because they are not going. He doesn't know them really well.
+Okay? The doctor doesn't say he has some... Maybe two, three times, and one was the last championship he went to, and he lost. How do you say what he lost? He lost because she didn't know how to train him to tell him how to... He was like, "Blocked." They were the two kids were jumping all the time like this and neither of them attacked the other during a lot of time.
+So I don't know how to reframe the...
+Lewis | 67:37
+ The referee? Yeah, the referee.
+Barbara | 67:38
+ There are free code time, and put them in the corners to talk with the trainers. This guy didn't tell him anything, any direction or... So he's a bit worried, I think, because the first time he went to a competition with the other sensors, he won two medals. He was gold and silver.
+So he was very confident for this competition, but he didn't have the lead he needed to be a lead, and this woman doesn't know how to lead. So he's a little...
+Lewis | 68:34
+ Well, if it happens again. If it happens again that, they're stalemated, right? They're just...
+Barbara | 68:40
+ No...
+Lewis | 68:40
+ Like this right then when you should say to him as soon as they go fight, yeah, or go... Or whatever they say at that competition, you just attack...
+Barbara | 68:52
+ Yeah that's...
+Lewis | 68:53
+ Right? That's your cue. That's your cue if.
+Barbara | 68:55
+ What the... Since I have stopped him but this time because they...
+Lewis | 69:00
+ Yes...
+Barbara | 69:01
+ They are really young and... It's... I'm really... For children that have never competed before, so they don't know how to do it. So if the coach has taught him if you attack first, you're going to win because he doesn't know how to and what to do.
+So you have to... You know what you are doing and so that you are bigger than him. But that's a problem because he's really small. So I always feel... The kids, he said, are one head taller than him.
+That's right, but it's really scary because they are bigger than him. But he's faster...
+Lewis | 70:08
+ Yeah, well, does your son always try when he fights people taller? Does he always try to hit their head?
+Barbara | 70:17
+ Not because he doesn't.
+Lewis | 70:20
+ Yeah, but it when, sometimes...
+Barbara | 70:23
+ But if you hit in the head, it's five points, and you hit in the body is one point. So he wants to hit in the head, but he doesn't reach them.
+Lewis | 70:34
+ Yeah, but the thing is that to defend against taller people, you always push against the stomach because they can't bend over...
+Barbara | 70:43
+ Yeah...
+Lewis | 70:44
+ Right? So even though it's one point, you want to always be checking their stomach. If they're a lot smaller than them, for example, like this... Costomato versus Ali.
+Barbara | 70:59
+ They were in the dojo and they were doing the... When they finished practicing, they were in line. Yesterday there were a lot of students because they mixed different times for the class. They mixed together so they could fight with different people.
+Because he always fights with the two same people. One of his best friends and one little girl who is smaller than him, but she's really good. She's the third in the community, so... So he always loses against them, but he knows how they fight.
+Yesterday the SE paid him with different kids. They were all girls. I don't know why there are no boys in this class. It was fun because he didn't know them, so... So he has...
+Lewis | 72:18
+ Hey.
+Barbara | 72:19
+ To think different. And...
+Lewis | 72:23
+ Yeah, but...
+Barbara | 72:24
+ They were all the same age as him and more or less the same level. There are two higher level 1. No. Yeah. They were all higher level. Not really much. His yellow orange and the others were orange and green, so it was a bit higher, but not really much.
+And they were, like, really tall. So when they were in the line at the end of the class to make the thing that they bent. I don't know what to say. The bow. The bow and the os. And with him. They were on a line.
+And they were like this five.
+Lewis | 73:13
+ So this is the... Obviously he's not allowed to punch like this. He has to punch slightly differently for karate, but if you're small, you can you punch not see you...
+Barbara | 73:25
+ Yes...
+Lewis | 73:25
+ Punch low to the stomach and it stops them, and you have to bring your head down.
+Barbara | 73:30
+ He has to punt in the run, he has to punch and don't be afraid of the bigger voice, but...
+Lewis | 73:48
+ Yeah. We...
+Barbara | 73:48
+ It's difficult because voices are bigger.
+Lewis | 73:53
+ Yeah. We would say don't be a head hunter. Don't be a head hunter. Because as soon as you start trying to reach, you should open...
+Barbara | 74:03
+ Yeah...
+Lewis | 74:03
+ Up your body, right?
+Barbara | 74:04
+ But he...
+Lewis | 74:04
+ And they're going to hit you.
+Barbara | 74:05
+ Wants to win in an epic way. So he goes for the higher points and waits to pick up the...
+Lewis | 74:21
+ C. Yeah. No problem. So...
+Barbara | 74:53
+ Sorry, Hamathon messenger, for my neighbor.
+Lewis | 75:04
+ Kicks his legs are flexible.
+Barbara | 75:08
+ He's flexible because he did ballot before e har it was agreed we have three daughters until arrive to my home. Yeah, he's flexible, but he wants to he's for the kata he's preparing the highest cs to compete. He's preparing the longest cut there is, so.
+And from the black bed I don't know the name he has learned. And he plans to do it in the final because he's he thinks he's going to the he is going to do that the final so he can win. He always aims to. To the higher so it's good that's good but I talking but you need to arrive to the final you need to practice the other one so to get to the final but...
+Lewis | 76:12
+ Yes.
+Barbara | 76:14
+ It's okay. I think it's going to do it right and have fun.
+Lewis | 76:20
+ And what do you do? How long? When I used to go when I was a child and I used to go to competitions, the day was quite long. It's like seven hours. Maybe quite a long day. So you have quite a long day tomorrow.
+Barbara | 76:34
+ It's 4 hours, but if the place from the competition is half an hour away from my home, it's in another city, so I wait a minute.
+Sorry. Yeah, I finished. So we need to drive for one hour and a half to go and one hour and a half to come back. So it's going to be a long day.
+Lewis | 77:29
+ An hour and...
+Barbara | 77:29
+ And now...
+Lewis | 77:29
+ A half. I thought he said, "Wow..."
+Barbara | 77:32
+ So. We need to be there at 09:30. So we need to get up early on Saturday...
+Lewis | 77:45
+ A long day.
+Barbara | 77:45
+ Long day. And after that...
+Lewis | 77:46
+ A long day.
+Barbara | 77:47
+ I have a birthday of one of my friends. So tomorrow I have a really long day. But I want to go to the... Because...
+Lewis | 78:01
+ What are you doing for the birthday?
+Barbara | 78:03
+ We are going to... I don't know if I'm going to arrive at the... We are going to eat in a place that they play music and they have food tracks, live music. After that there is a concert in the same place.
+We are going to do that. After that, we don't know because we are for 40 mothers with no kids. We don't know how it's going to be because they are friends from the school, they are the mothers of friends of my children.
+Lewis | 78:55
+ Yes. So free evening...
+Barbara | 78:57
+ Free evening.
+Lewis | 78:57
+ A very...
+Barbara | 78:57
+ Yeah.
+Lewis | 78:58
+ Free evening...
+Barbara | 78:58
+ So we have planned it for like, I don't know, two months ago we have put this day and last week they told me we have the competition on the same day and it looks big and we have been trying to move it but we can't because the other day, one doesn't... Isn't a high level, the other one it's really difficult.
+So I tell them, "Okay, we keep the date and I arrive when I arrive. Okay, I will go. I don't know at what time I will arrive, but maybe I arrived after dinner or... But I arrived at the concert because the concert is... I maybe it starts at 5 pm. So I think I have enough time to arrive.
+Lewis | 80:01
+ Yeah. And...
+Barbara | 80:02
+ We don't want to be bad friends, but we want your son to lose quickly so you can come early.
+Lewis | 80:20
+ He's probably going to have the best day ever tomorrow now. What do you do while you're waiting? Do you eat, do you at the competition? What would you like to do?
+Barbara | 80:35
+ We eat. We try to entertain my daughter because she gets really bored. So tomorrow we are going to write the Christmas list.
+Lewis | 80:51
+ Choice. Good choice.
+Barbara | 80:53
+ Between competition...
+Lewis | 80:53
+ Yes...
+Barbara | 80:55
+ We watch the other competition competitors because... This time from our club, they are going, I think five or six kids, so we have a lot of people to cheer.
+Lewis | 81:19
+ When I used to go when I was younger, I used to get there and sleep because I black belt, so I have to wait ages to fight. But we go together. We...
+Barbara | 81:26
+ Yeah.
+Lewis | 81:29
+ Carpool. So I have to wait hours. So I get there and just fall asleep.
+Barbara | 81:32
+ He's the youngest one and the least level, so he's one of the first.
+Lewis | 81:42
+ Yeah.
+Barbara | 81:42
+ So I...
+Lewis | 81:42
+ Yeah.
+Barbara | 81:42
+ Think we are going to... They are here, they split the category. So one comes to compete in the morning. And the other ones compete in the afternoon. So the big ones and the higher levels... Best compete in the afternoon.
+So they don't need to be all day there because when I think when you arrived to complete, you are tired of being inside the pavilion with all the noise and doing nothing. It has to be tired.
+When it arrives...
+Lewis | 82:24
+ Yeah...
+Barbara | 82:24
+ When it arrives, your time, you are not focused because you are tired. I think you need to be really focused on what you are doing when you are competing...
+Lewis | 82:34
+ Yes.
+Barbara | 82:34
+ In this kind of...
+Lewis | 82:39
+ Yeah, I feel the less decisions I make before I fight, the better I fight. So I try not to think about anything. I try not to make any decisions. I just sleep as much as possible, then I wake up quickly, warm up, and I'll do the first fight and the first FTE is like a nice warm... Up. It's great. Yeah. At what time do you think you will be with your friends? What time do you think you will come home? Are you guys late birds, early birds?
+Barbara | 83:12
+ We are late birds.
+Lewis | 83:14
+ What? Nice. Are you going to be drinking beer? Wine?
+Barbara | 83:20
+ I don't drink alcohol. So I think they are going to drink. I...
+Lewis | 83:24
+ Yes.
+Barbara | 83:24
+ They drink beer and wine. I think during the meal they will drink wine and after they drink maybe beer or maybe cocktails. We drink really heavily. It's really rare not to drink alcohol. I'm a really rare person, and sometimes I have to fake drinking.
+But that's...
+Lewis | 83:56
+ Yes.
+Barbara | 83:56
+ A true story, because if I don't drink, people tend to try to convince me to drink. No, not so many times. But when I was younger, when I was in a disco, I have a little...
+Lewis | 84:24
+ Hello, how are you? Nice to meet you, very nice. What's your name? Nice to meet you, Gabriel, I'm Lowis. And Gabriel, how old are you? How old are you?
+Barbara | 84:47
+ How old are you?
+Lewis | 84:54
+ Wow, eleven, wow. And how are you today? How are you today?
+Barbara | 85:07
+ Good. You are sick because you have much a pain in the stomach. Yes. Scale la.
+Lewis | 85:25
+ So tomorrow karate. Yes, good job, very good job and what's your favorite color, what's your fa very nice, very good blue and be very good and do you like pizza?
+Barbara | 85:47
+ Yes.
+Lewis | 85:50
+ Yes, I do. Yes, I do.
+Barbara | 85:55
+ Do you...
+Lewis | 85:56
+ Good. And can...
+Barbara | 85:56
+ Not like BACMOON?
+Lewis | 85:59
+ Yes, I love Pokemon. My favorite Pokemon is Squirtle, my favorite Pokemon. Wow, with the bag, he has a back.
+Barbara | 86:22
+ My favorite...
+Lewis | 86:23
+ Wow. And...
+Barbara | 86:23
+ Pokemons is Bulbasor...
+Lewis | 86:27
+ Yes, that's a good poker one. That's a very good poker one. And what color is pic chu what color is...
+Barbara | 86:37
+ Yellow black on bran.
+Lewis | 86:43
+ And... Can it fly? No, it can't.
+Barbara | 86:52
+ One picaacho fly I see...
+Lewis | 86:57
+ One can...
+Barbara | 86:58
+ And mat in a TV series. In a TV series, there is a Pica book like. Yeah.
+Lewis | 87:08
+ And can squirttle swim can squirt or swim.
+Barbara | 87:12
+ Yes.
+Lewis | 87:15
+ Yes he can very good and h can Charazad well he can do a lot. Can Charizard breathe fire? Yes, he can.
+He's a fire type, and what type is Pikachu? What type is... Oh, electric type. Good. What Pokemon don't you like? What Pokemon don't you like?
+Barbara | 88:04
+ He likes Pokemons...
+Lewis | 88:08
+ And when did you last play Pokemon? When did you last play Pokemon?
+Barbara | 88:20
+ And the final week. Guanmoama.
+Lewis | 88:37
+ Last week. Okay, last weekend, and when did you sorry, when did you last go swimming? When did you last go swimming?
+Barbara | 88:50
+ Another gold. And this message two months ago to...
+Lewis | 89:01
+ Two months ago, and when did you last go to karate? When did you last go to karate?
+Barbara | 89:11
+ What the weice I got at the old ones become.
+Yesnoon.
+Lewis | 89:32
+ Good. Yesterday I went this morning I.
+Barbara | 89:52
+ I will a gen too.
+Lewis | 89:57
+ Good. This afternoon you will...
+Barbara | 89:59
+ Yes...
+Lewis | 90:00
+ Go to karate very nice and...
+Barbara | 90:04
+ It tomorrow I love a competition...
+Lewis | 90:18
+ Wow. Tomorrow you will go to a competition...
+Barbara | 90:20
+ Yes...
+Lewis | 90:23
+ Very nice, and you cats you will do very good and will you fight? Wow, very impressive. That is really cool. That is impressive.
+Barbara | 90:44
+ Impressive as impressive.
+Lewis | 90:44
+ Very good job.
+Barbara | 90:51
+ What's level is it? Are you done? I am yellow orange.
+Lewis | 91:09
+ Firstow depressive. Very good. And what is your favorite kick? What is your favorite kick?
+And what Katan will you do tomorrow? What kta will you do tomorrow? Two...
+Barbara | 91:49
+ He arrives at the final. He is going to... So...
+Lewis | 91:52
+ Yes... Wow w wow impressive, very impressive. Would you like to play a game would you like to play a game? Okay, good, okay, here we go, let me just grab it here. Memory sports. Okay. Perfect. I'm just gonna share my screen. Here we gom and it's a memory game, here we go and okay, perfect, okay, so please can you choose two numbers.
+Six. Okay, soccer and do you like soccer? No. No, I don't. No, I don't and number 444 did you say yeah, squash okay my go my gos teachers go number 16 archery I love archery do you like archery? Nice, very good.
+Okay, and I'm going to choose number nine, so it's my go again. It's my go again because I got it right. Okay, number 13, snowboarding. And can you snowboard...
+Barbara | 94:01
+ We never. TED...
+Lewis | 94:05
+ Number 40, I'm very...
+Barbara | 94:07
+ I think...
+Lewis | 94:08
+ Lucky today.
+Barbara | 94:08
+ You're cheating.
+Lewis | 94:10
+ No, there we go, it's your go question number...
+Barbara | 94:18
+ And 4.
+Lewis | 94:19
+ Eleven and four, very good, soccer, and you'll go again, two, yoga. Which number next? Number 50 tennis. Okay, so it's my go number five rugby. I like this game, it's from England rugby and maybe two... No, that's yoga.
+Okay, and...
+Barbara | 95:03
+ No 1010.
+Lewis | 95:04
+ 15 1010s and 15. Very good. And can you...
+Barbara | 95:19
+ No...
+Lewis | 95:19
+ Play tennis? No, interesting. Which number would you like next? Twelve, good... Eight, I think eight and six. No...
+Barbara | 95:50
+ I'm in.
+And 3271...
+Lewis | 96:02
+ 3, it's well, and do you wait lift no but you look strong wow sometimes good and which number would you like which two seven yoga very good and the last two numbers 1 soccer are 1 and 6 and when did you last play football? When did you last play football?
+Well done, by the way, you won. No, well, good job, very good job, but when did you last play football?
+Barbara | 96:56
+ You present that because I don't know min what think the last week...
+Lewis | 97:08
+ Last week.
+Barbara | 97:10
+ We have like a...
+Lewis | 97:11
+ Very good...
+Barbara | 97:11
+ A small soccer field here in our common area for the building we have a small court with
+Lewis | 97:26
+ Yes...
+Barbara | 97:28
+ Two two gold wait to go on a basket for basketball...
+Lewis | 97:37
+ Would you like to play one more? Do you know how to play Connect 4? Do you know Connect 4?
+Barbara | 97:44
+ One except...
+Lewis | 97:45
+ It's when you have...
+Barbara | 97:45
+ One not...
+Lewis | 97:46
+ To get... Yes. Okay, so you can choose each number. One, two, three, four, five, or six, seven. So which number would...
+Barbara | 97:58
+ Seven, four.
+Lewis | 97:59
+ You like number four, good choice. Okay, here's your question, what do they do? Is it a fireman, a teacher, a nurse, or a doctor? What do they...
+Barbara | 98:17
+ I looked.
+Lewis | 98:18
+ Do they? Doctor, let's have a look. Yes, very good job. Okay, now it's my go, so I'm going to go number five. What is this for me? What is your favorite animal? My favorite animal is a monkey, what's your favorite animal? Dragon nice, what year is he born in? Is he born in the year of the dragon?
+Barbara | 98:59
+ I know...
+Lewis | 99:01
+ Is he?
+Barbara | 99:03
+ From 2002 to 2015. I do know the year.
+Lewis | 99:11
+ No, in Asia, everyone has an animal. I don't know what 2015.
+Barbara | 99:15
+ I love...
+Lewis | 99:20
+ I'm born in '88, so I'm born in the year of the...
+Barbara | 99:22
+ Don't know which we are, okay, the web, the other, or...
+Lewis | 99:28
+ Which number would you like next? Which number? Okay, good, I know this, but what is your favorite color? What is your blue? My favorite color is blue. Good. Alright...
+Barbara | 99:44
+ Where's the Daniel...?
+Lewis | 99:44
+ Okay, Miro...
+Barbara | 99:45
+ Lacavra? He's the dear of the goat.
+Lewis | 99:51
+ Okay, yes. Interesting, very interesting. Okay, do you prefer chess or badminton? I prefer...
+Barbara | 100:04
+ I know.
+Lewis | 100:04
+ Chess, do you?
+Barbara | 100:06
+ I love juice.
+Lewis | 100:09
+ Very good, do you prefer chess...?
+Barbara | 100:14
+ Do you prefer chess? Yes...
+Lewis | 100:18
+ Yes...
+Barbara | 100:18
+ I do.
+Lewis | 100:20
+ Good, you prefer chess, I do too, very interesting. Okay, where would you like to go next? Which number? Number four? How do you go to school? Do you go to school? I go to school by bus. Can you say by bus? Good, I got to school by a motorbike...
+Barbara | 100:54
+ I go to school with my. My.
+Lewis | 101:00
+ By bus. Very nice, but I go by motorbike. Nice. Okay, whose go is it? It's my go, it's my go. Okay, here we go, I'm going to go here, number three, what do they do? I think they're a teacher, are they a teacher? Is this correct? Are they a...?
+Barbara | 101:27
+ No.
+Lewis | 101:27
+ Teacher? No, are they a doctor, are they a nurse, are they a fireman? Hey, very good and correct answer very good. They are a fireman. They are a fireman. So he is sorry, he is a fireman.
+Barbara | 101:52
+ I like a computer program.
+Lewis | 101:59
+ I know someone who likes computer programming as well. I think your Loom likes computer programming as well. But it's so cool that you like computer programming. It's so cool. I love computer programming as well. I program this game, it's very basic.
+Yeah, I program... Because I used to teach hundreds of children. I used to teach a hundred kids a day. So I made all my own assets and everything like that. So where would you like to go? Which number six? What is your favorite drink? What is your favorite drink?
+Barbara | 102:47
+ Water or juice are still far away.
+Lewis | 102:54
+ What is your favorite trick? Do you like milkshakes?
+Barbara | 103:06
+ Yes, it makes it...
+Lewis | 103:11
+ My favorite drink? So you can say I love milkshakes I love milkshakess.
+Barbara | 103:19
+ I love a...
+Lewis | 103:26
+ Okay very good mi go I'm going to go number spi what is the weather like today? Today it is where I am... It's sunny? Is it sunny in Spain? Is it sunny in Spain? It's cloudy. Interesting. Okay, where would you like to go? Which...
+Barbara | 103:58
+ And three...
+Lewis | 103:58
+ Number three? Okay, what is your favorite season? Do you like spring, do you like summer hot? Do you like autumn, LLaMA, or do you like winter? It's so cold.
+Barbara | 104:21
+ Summer and winter.
+Lewis | 104:26
+ Summer and winter. I love autumn. Barbara, what's your favorite...?
+Barbara | 104:33
+ My favorite season is autumn as well.
+Lewis | 104:38
+ Very nice. Okay, I'm going to go... I think I will go here. When is your birthday? My birthday is in July. My birthday is in the summer. When is your birthday? Gabriel, when is your birthday?
+Barbara | 105:01
+ My birthday is in...
+Lewis | 105:10
+ Wow, very good. Soon is quite soon after Christmas.
+Barbara | 105:14
+ Cha o of Miro.
+Lewis | 105:18
+ Wow, the 10th of Marte, my birthday is the 21st of July very far away. Okay, very good. Okay, which number would you like? Which number? Number four? Okay, where do you study? Where do you stud? Do you study at the zoo? Do you study at home? Do you...
+Barbara | 105:53
+ He does...
+Lewis | 105:53
+ Study at school?
+Barbara | 105:54
+ Understand very much and...
+Lewis | 105:59
+ No, okay, good...
+Barbara | 105:59
+ He only goes to school and lives with the rents of what he hears at school. He doesn't need to study because he's really clever. Until now...
+Lewis | 106:17
+ Nice, that...
+Barbara | 106:17
+ When the...
+Lewis | 106:17
+ Very sweet.
+Barbara | 106:17
+ Time arrives, we need to study. And we. We will see what happens when he needs us. Sly...
+Lewis | 106:24
+ Okay, so I'm going to go here. What sports do you like? I like karate. What sports do you like?
+Barbara | 106:35
+ I know who got of...
+Lewis | 106:38
+ Awesome, okay, very good, and where would you like to go next? Which number? What is your favorite subject? What is your favorite subject?
+Barbara | 106:55
+ Mob's art mt E8...
+Lewis | 107:01
+ Well, Los, your favorite subject is math. Art and... Why do you like art? Why do you like art?
+Barbara | 107:15
+ I know art and craft us add some craft.
+Lewis | 107:23
+ Very nice, my favorite...
+Barbara | 107:28
+ My favorite subjects are math, art, and craft and...
+Lewis | 107:38
+ Very good, well done. No, congratulations, you beat me very good job. Nice. I love this game. You did very well, and you answered very well. Good job, very good job. Okay, yeah, so good luck tomorrow.
+Barbara | 108:04
+ Every... And I say is...
+Lewis | 108:14
+ Goodbye, good luck. What a lovely young man. Very...
+Barbara | 108:18
+ He is going to...
+Lewis | 108:19
+ Nice young man.
+Barbara | 108:19
+ Have breakfast because he has had breakfast. So I told him to go and have breakfast because it's going to be the time of... Have dinner, and he hasn't had breakfast.
+Lewis | 108:38
+ Yeah, I think what I've done is I've already uploaded to your page the questions I had ready for today's lesson for the interview.
+Barbara | 108:50
+ Yeah, because...
+Lewis | 108:50
+ Lesson for the interview.
+Barbara | 108:51
+ Again, we didn't do what we were meant to.
+Lewis | 108:54
+ Yeah, I already uploaded and I uploaded the I some of them are samples from someone who hires Angular and JavaScript. So they're actually from someone who...
+Barbara | 109:09
+ Okay...
+Lewis | 109:09
+ Hires as well.
+Barbara | 109:10
+ I'm thinking...
+Lewis | 109:11
+ Yeah. So...
+Barbara | 109:11
+ Maybe next week I'm going to book other days every day from Monday to Friday because on Thursday evening I have a job. Yeah, like a talent spray in the evening. So to you like an intensive...
+Lewis | 109:45
+ Yes, we can do it. Intensive week, and it'll be good because you've got quite a busy weekend.
+Barbara | 109:52
+ Yeah. I have a busy...
+Lewis | 109:53
+ You have.
+Barbara | 109:53
+ Weekend because on Sunday, it's my sister-in-law's birthday, so I have a really busy weekend.
+Lewis | 110:03
+ And you've had a busy morning today. A very busy morning.
+Barbara | 110:10
+ I have entertaining entertainment with him, but...
+Lewis | 110:19
+ Have you eaten...?
+Barbara | 110:21
+ Yeah, I...
+Lewis | 110:21
+ Had breakfast?
+Barbara | 110:22
+ I have breakfast when I wake up. But when he wakes up and he tells me, "Do you want to have breakfast with me?", and I tell him I am going to enter the class. When I finish the class, I have a second breakfast with you, so he asked me if I wanted to talk. Hey, I'm finishing. I'm going to have dinner now.
+Lewis | 110:47
+ I'm going to go have dinner. I'm going to go have dinner.
+Barbara | 110:53
+ Okay? So...
+Lewis | 110:53
+ Yeah, okay, well, have a...
+Barbara | 110:56
+ Yeah...
+Lewis | 110:56
+ Lovely weekend. I hope you make it on time to, yes, the whole weekend and, yeah, it relax, enjoy it, enjoy the weekend, and then we can have a full week next week for your...
+Barbara | 111:12
+ Okay?
+Lewis | 111:12
+ Job fair.
+Barbara | 111:13
+ Okay...
+Lewis | 111:13
+ No problem.
+Barbara | 111:13
+ Perfect. See you Monday. Have a good weekend. You too. Bye.
+Lewis | 111:19
+ Thank. By four.
